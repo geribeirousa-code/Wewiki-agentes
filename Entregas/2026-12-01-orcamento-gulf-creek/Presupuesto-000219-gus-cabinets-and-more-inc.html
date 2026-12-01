@@ -1,0 +1,203 @@
+<meta charset="utf-8">
+<title>Presupuesto 000219 — Gus Cabinets and More Inc | Clean Touch Cabinets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@400;600;700;800&family=Big+Shoulders+Display:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal-claro:#8FBEC1; --teal-escuro:#36646E;
+  --terra-1:#F0DDD3; --terra-2:#D9A891; --terra-3:#C4846A; --terra-4:#A9634A; --terra-5:#8A4A36;
+  --tinta:#1B3238; --papel:#F7F3EF; --grafite:#4A6068; --mesa:#E4DCD4;
+  --risco:rgba(54,100,110,.14);
+  --display:'Big Shoulders','Big Shoulders Display',Oswald,sans-serif;
+  --cota:'IBM Plex Mono',ui-monospace,monospace;
+  --marca:'IBM Plex Serif',Georgia,serif;
+  --corpo:'Instrument Sans',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--mesa);font-family:var(--corpo);color:var(--tinta);line-height:1.5;
+     -webkit-font-smoothing:antialiased;padding:40px 0}
+.folha{width:940px;margin:0 auto;background:#fff;box-shadow:0 24px 64px rgba(54,100,110,.22)}
+.topo{background-color:var(--teal-escuro);color:var(--papel);padding:34px 56px 26px;
+      display:flex;justify-content:space-between;align-items:stretch;gap:40px;
+      background-image:linear-gradient(rgba(247,243,239,.07) 1px,transparent 1px),
+                        linear-gradient(90deg,rgba(247,243,239,.07) 1px,transparent 1px);
+      background-size:60px 60px}
+.topo .esq{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}
+.lockup{font-family:var(--display);font-weight:700;font-size:70px;line-height:.9;
+        text-transform:uppercase;letter-spacing:.01em;text-align:center;width:fit-content}
+.lockup .cab{display:flex;justify-content:space-between;width:100%;
+             font-family:var(--marca);font-weight:400;font-size:17px;
+             color:var(--terra-2);margin-top:8px}
+.topo .contato-esq{font-family:var(--cota);font-size:12px;letter-spacing:.03em;color:#BFD6D9;
+                   margin-top:24px;line-height:1.9}
+.topo .direita{text-align:right;display:flex;flex-direction:column;align-items:flex-end;
+               justify-content:space-between}
+.topo .grupo-dir{display:flex;flex-direction:column;align-items:flex-end}
+.topo .rotulo-dir{font-family:var(--cota);font-size:10px;letter-spacing:.2em;
+                  text-transform:uppercase;color:var(--terra-2);margin-top:5px}
+.topo .valor-dir{font-family:var(--display);font-weight:700;text-transform:uppercase;
+                 letter-spacing:.01em;line-height:1.05;color:#fff}
+.topo .valor-dir.cliente{font-size:48px}
+.topo .valor-dir.medio{font-size:19px}
+.topo .valor-dir.numero{font-size:30px}
+/* linha de cota — assinatura visual da marca, usada aqui como moldura do valor total */
+.cota-total{background:var(--papel);padding:20px 56px 20px;
+            display:flex;flex-direction:column;align-items:center;gap:8px}
+.rotulo{font-family:var(--cota);font-size:10.5px;letter-spacing:.19em;text-transform:uppercase;
+        color:var(--terra-5)}
+.cota-total .rotulo{letter-spacing:.24em}
+.cota-total .linha{width:100%;max-width:640px;display:flex;align-items:center;gap:0}
+.cota-total .tick{width:1px;height:16px;background:var(--terra-4);flex-shrink:0}
+.cota-total .trace{flex:1;height:1px;background:var(--teal-claro)}
+.cota-total .valor{font-family:var(--cota);font-weight:600;font-size:56px;letter-spacing:-.02em;
+                    color:var(--teal-escuro);white-space:nowrap;padding:0 20px}
+.cota-total .meta{font-family:var(--cota);font-size:12.5px;letter-spacing:.03em;
+                  color:var(--teal-escuro);margin-top:2px}
+.cota-total .meta b{color:var(--teal-escuro);font-weight:600}
+.corpo{padding:32px 56px 8px}
+.tit-doc{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase;
+         letter-spacing:.01em;color:var(--teal-escuro);text-align:center;line-height:1.15}
+.tit-doc .sub{display:block;font-family:var(--cota);font-size:11px;font-weight:500;
+              letter-spacing:.2em;color:var(--terra-5);margin-top:10px}
+h3.sec{font-family:var(--display);font-weight:700;font-size:22px;text-transform:uppercase;
+       letter-spacing:.06em;color:var(--teal-escuro);margin:38px 0 14px;
+       display:flex;align-items:center;gap:16px}
+h3.sec::after{content:"";flex:1;height:1px;background:var(--risco)}
+p.txt{font-size:14.5px;color:var(--grafite);max-width:780px}
+p.txt + p.txt{margin-top:10px}
+p.txt strong{color:var(--tinta);font-weight:600}
+.ambientes{display:grid;grid-template-columns:1fr 1fr;gap:8px 34px;margin-top:6px}
+.ambientes div{font-size:13.5px;color:var(--grafite);padding:7px 0;
+               border-bottom:1px dotted rgba(74,96,104,.3)}
+.ambientes div::before{content:"—";color:var(--terra-4);margin-right:8px}
+.crono{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--risco)}
+.crono div{padding:18px 22px}
+.crono div + div{border-left:1px solid var(--risco)}
+.crono .v{font-family:var(--cota);font-size:14.5px;color:var(--tinta);margin-top:7px}
+.termos{background:var(--papel);border-top:3px solid var(--teal-escuro);margin-top:40px;
+        padding:32px 56px 36px}
+.termos h3{font-family:var(--display);font-weight:700;font-size:22px;text-transform:uppercase;
+           letter-spacing:.06em;color:var(--teal-escuro);text-align:center;margin-bottom:20px}
+.termos ol{list-style:none;counter-reset:t;display:grid;gap:11px}
+.termos li{counter-increment:t;font-size:13.8px;color:var(--grafite);padding-left:34px;
+           position:relative;line-height:1.55}
+.termos li::before{content:counter(t);position:absolute;left:0;top:1px;font-family:var(--cota);
+        font-size:11px;font-weight:600;color:var(--papel);background:var(--teal-escuro);
+        width:20px;height:20px;display:flex;align-items:center;justify-content:center}
+.termos li b{color:var(--tinta);font-weight:600}
+.termos li em{font-style:normal;font-family:var(--cota);font-size:13px;color:var(--terra-5)}
+footer{background-color:var(--teal-escuro);color:var(--papel);padding:26px 56px 28px;
+       display:flex;justify-content:space-between;align-items:flex-end;gap:30px;
+       background-image:linear-gradient(rgba(247,243,239,.07) 1px,transparent 1px),
+                         linear-gradient(90deg,rgba(247,243,239,.07) 1px,transparent 1px);
+       background-size:60px 60px}
+footer .assin{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase;
+              letter-spacing:.03em;line-height:.9}
+footer .assin .cab{display:flex;justify-content:space-between;width:100%;
+                   font-family:var(--marca);font-weight:400;font-size:11px;
+                   color:var(--terra-2);margin-top:8px}
+footer .pag{text-align:right;font-family:var(--cota);font-size:11px;letter-spacing:.03em;
+            color:#BFD6D9;line-height:1.95}
+footer .pag .r{color:var(--terra-2);letter-spacing:.18em;text-transform:uppercase;font-size:10px;
+               display:block;margin-bottom:5px}
+.espacador-print{display:none}
+@media print{
+  @page{size:letter;margin:0}
+  body{background:#fff;padding:0}
+  /* largura já na medida física da página (816px = 8.5in a 96dpi) — nada de zoom/scale,
+     scrollHeight/getBoundingClientRect/margin-top ficam todos na mesma unidade física,
+     sem conversão. zoom foi tentado antes e causou leituras inconsistentes (scrollHeight
+     lê pré-zoom, getBoundingClientRect lê pós-zoom) que geraram folha extra fantasma. */
+  /* NUNCA display:flex aqui — fragmentação de flexbox em impressão é instável no
+     Chrome (altura total bate certo, mas ele pagina errado mesmo assim). Bloco
+     normal pagina de forma confiável. */
+  .folha{width:816px;box-shadow:none;margin:0}
+  .topo{padding:15px 38px 11px}
+  .lockup{font-size:42px}
+  .lockup .cab{font-size:11px;margin-top:6px}
+  .topo .contato-esq{margin-top:10px;line-height:1.45}
+  .topo .rotulo-dir{font-size:8.5px}
+  .topo .valor-dir.cliente{font-size:28px}
+  .topo .valor-dir.medio{font-size:13px}
+  .topo .valor-dir.numero{font-size:19px}
+  .cota-total{padding:9px 38px 9px;gap:4px}
+  .rotulo{font-size:9px}
+  .cota-total .valor{font-size:31px;padding:0 12px}
+  .cota-total .meta{font-size:10px}
+  .corpo{padding:11px 38px 10px}
+  .tit-doc{font-size:16px}
+  .tit-doc .sub{font-size:9.5px;margin-top:6px}
+  h3.sec{margin:10px 0 6px;font-size:14px}
+  p.txt{font-size:10px}
+  p.txt + p.txt{margin-top:5px}
+  .ambientes{gap:4px 30px;margin-top:3px}
+  .ambientes div{padding:4px 0;font-size:9.5px}
+  .crono div{padding:9px 16px}
+  .crono .v{margin-top:3px;font-size:10.5px}
+  /* altura calculada em Python (ver gerar_pdf) — empurra termos+footer pra base
+     exata da ÚLTIMA página. É uma <div> de altura real, não margin: margin-top
+     que cruza uma quebra de página é DESCARTADO pelo Chrome (achado no job
+     000213) — só um elemento de bloco de verdade atravessa a quebra direito. */
+  .espacador-print{display:block}
+  .termos{padding:15px 38px 15px}
+  .termos h3{font-size:14px;margin-bottom:7px}
+  .termos ol{gap:4px}
+  .termos li{font-size:9.5px;padding-left:25px;line-height:1.25}
+  .termos li::before{font-size:9px;width:16px;height:16px}
+  .termos li em{font-size:9.5px}
+  footer{padding:14px 38px 16px}
+  footer .assin{font-size:17px}
+  footer .assin .cab{font-size:9px;margin-top:6px}
+  footer .pag{font-size:9px}
+  footer .pag .r{font-size:8px}
+}
+@media print{html,body{background:#36646E}}</style>
+
+<div class="folha">
+  <div class="topo">
+    <div class="esq">
+      <div class="lockup">CLEAN<br>TOUCH<span class="cab"><span>C</span><span>A</span><span>B</span><span>I</span><span>N</span><span>E</span><span>T</span><span>S</span></span></div>
+      <div class="contato-esq">
+        cleantouchcharlotte@gmail.com<br>
+        7808 Causeway Dr · Charlotte, NC 28227
+      </div>
+    </div>
+    <div class="direita">
+      <div class="grupo-dir"><div class="valor-dir cliente">Gus Cabinets and More Inc</div><div class="rotulo-dir">Facturado a</div></div>
+      <div class="grupo-dir"><div class="valor-dir medio">TK Construction · 7902 Gulf Creek</div><div class="rotulo-dir">Servicio realizado en</div></div>
+      <div class="grupo-dir"><div class="valor-dir numero">000219</div><div class="rotulo-dir">Nº de presupuesto</div></div>
+    </div>
+  </div>
+
+  <div class="cota-total">
+    <div class="rotulo">Valor total</div>
+    <div class="linha"><span class="tick"></span><span class="trace"></span><span class="valor">$3,800.00</span><span class="trace"></span><span class="tick"></span></div>
+    <div class="meta"><b>Fecha de emisión:</b> 01/12/2026 &nbsp;·&nbsp; <b>Validez:</b> 30 días</div>
+  </div>
+
+  <div class="corpo">
+    <div class="tit-doc">Propuesta de instalación de gabinetes<span class="sub">Instalación de Gabinetes, Paneles y Fillers</span></div>
+    <h3 class="sec">Proyecto</h3>
+    <p class="txt">Instalación de 44 gabinetes base, 7 paneles pequeños y 30 fillers, conforme al proyecto TK-7902 Gulf Creek (Custom Full Overlay, puerta Shaker) del 22/07/2026, de Gus Cabinets and More Inc. El servicio incluye: instalación de los gabinetes base; instalación de los paneles; instalación de los fillers; nivelación, alineación y fijación; cortes y ajustes necesarios; y acabados y ajustes finales de instalación.</p>
+    <h3 class="sec">Cronograma</h3>
+    <div class="crono">
+      <div><div class="rotulo">Fecha de inicio</div><div class="v">Por definir</div></div>
+      <div><div class="rotulo">Duración estimada</div><div class="v">Por definir</div></div>
+    </div>
+    <h3 class="sec">Observaciones</h3>
+    <p class="txt">Esta propuesta ha sido elaborada con base en la información e imágenes disponibles hasta la fecha de emisión. Si durante la ejecución se identifican condiciones no visibles previamente, ajustes estructurales, trabajos adicionales o acabados especiales no contemplados en esta propuesta, el valor final podrá ser ajustado previa aprobación del cliente.</p>
+  </div>
+
+  <div class="espacador-print" style="height:161px"></div>
+  <div class="termos-footer-grupo">
+    <div class="termos">
+      <h3>Términos & condiciones</h3>
+      <ol><li><b>Forma de pago</b> — 30% al inicio de los trabajos; 70% al día siguiente de la finalización del servicio.</li><li><b>Preparación del sitio</b> — todo el material debe estar completo y en el lugar antes de la fecha programada.</li><li><b>Retornos</b> — causados por material faltante, obra incompleta o solicitudes adicionales del cliente: <em>la primera visita extra es de cortesía</em>; a partir de la segunda, será cobrada como visita adicional.</li><li><b>Trabajo parcialmente pendiente</b> — en caso de trabajo pendiente por motivo ajeno a Clean Touch (ej.: encimera aún no instalada, piezas faltantes, material faltante), el cliente podrá retener como máximo el <em>20% del valor pendiente</em> hasta la conclusión.</li><li><b>Garantía</b> — los errores de instalación de nuestra parte serán corregidos sin costo.</li><li><b>Trabajos adicionales</b> — requieren orden de cambio por escrito antes de su ejecución.</li></ol>
+    </div>
+    <footer>
+      <div class="assin">Clean Touch<span class="cab"><span>C</span><span>a</span><span>b</span><span>i</span><span>n</span><span>e</span><span>t</span><span>s</span></span></div>
+      <div class="pag"><span class="r">Información de pago</span>Beneficiario: Clean Touch Cabinets · Zelle: (980) 280-6516 · Bank of America · EIN: 38-4316081</div>
+    </footer>
+  </div>
+</div>
