@@ -1,0 +1,161 @@
+{
+  "dia": 545,
+  "semana": 91,
+  "data": "2026-12-04",
+  "bloco": "gerais",
+  "sigla": "Tg",
+  "livro": "Tiago",
+  "capitulos": [
+    3
+  ],
+  "passagem": "Tiago 3",
+  "titulo": "Uma língua pequena e uma sabedoria que vem do alto",
+  "checklist": [
+    {
+      "rotulo": "Tiago 3",
+      "partes": [
+        "3:1–6",
+        "3:7–12",
+        "3:13–18"
+      ]
+    }
+  ],
+  "carregar": "Ao ler, pergunte: **que palavra minha, esta semana, acendeu ou apagou algo?** E: **meu jeito de pensar vem de cima ou de baixo?**",
+  "contexto_rapido": {
+    "quando": {
+      "texto": "A carta é atribuída a **Tiago, irmão de Jesus**, líder da igreja de Jerusalém (At 15; Gl 1:19). Se foi ele, é anterior a ~62 d.C., uma das cartas mais antigas do NT, escrita “às doze tribos dispersas” (1:1).",
+      "certeza": "maioria"
+    },
+    "comum": {
+      "texto": "No mundo antigo, **palavra era reputação**: honra e vergonha moviam a comunidade, e um boato arruinava famílias. Ser **mestre** (3:1) dava prestígio, por isso era ambicionado.",
+      "certeza": "maioria"
+    },
+    "curiosidade": "Tiago 3 **ecoa Provérbios** (“a morte e a vida estão no poder da língua”, Pv 18:21) e o Sermão do Monte (Mt 12:36): sabedoria judaica com o jeito de Jesus."
+  },
+  "mapa": {
+    "regiao": "bbox",
+    "bbox": [
+      8,
+      28,
+      46,
+      42.5
+    ],
+    "lugares": [
+      "Jerusalém",
+      "Antioquia da Síria",
+      "Éfeso",
+      "Alexandria",
+      "Roma",
+      "Babilônia"
+    ],
+    "numerar": true,
+    "sem_nomes": true,
+    "textos": [
+      {
+        "texto": "A dispersão",
+        "lon": 28,
+        "lat": 33.2
+      }
+    ],
+    "legenda": "Jerusalém (1) é a cidade de Tiago. As outras são **exemplos** de comunidades judaicas na dispersão; a carta não cita cidades."
+  },
+  "notas": [
+    {
+      "ref": "3:1–2",
+      "tipo": "palavra",
+      "titulo": "Quem ensina é julgado com mais rigor",
+      "texto": "“Mestres” é **didaskaloi** (G1320); “julgamento” é **krima** (G2917), sentença. Tiago diz “nós”: ele se inclui, e admite que **todos tropeçam** em muita coisa (v. 2, verbo **ptaiō**, G4417). Perfeito aqui é “maduro”, não sem falhas.",
+      "certeza": "consenso",
+      "orig": {
+        "orig": "κρῖμα",
+        "translit": "krima",
+        "strong": "G2917 (a conferir)"
+      }
+    },
+    {
+      "ref": "3:3–4",
+      "tipo": "costume",
+      "titulo": "Freio e leme: coisas pequenas que guiam",
+      "texto": "Cavalos eram guiados por um **freio** na boca, e grandes navios por um **leme**, um grande remo de direção. Pequenos, mas decidem para onde tudo vai.",
+      "certeza": "consenso"
+    },
+    {
+      "ref": "3:5–6",
+      "tipo": "lugar",
+      "titulo": "“Ela é um fogo… acende a Geena”",
+      "texto": "“Geena” é **géenna** (G1067), o **vale de Hinom**, ao sul de Jerusalém, onde houve sacrifícios de crianças (2Rs 23:10; Jr 7:31). Virou símbolo de juízo. A língua mal usada se liga a essa destruição.",
+      "certeza": "texto",
+      "orig": {
+        "orig": "γέεννα",
+        "translit": "géenna",
+        "strong": "G1067"
+      }
+    },
+    {
+      "ref": "3:7–8",
+      "tipo": "costume",
+      "titulo": "Domar tudo, menos a língua",
+      "texto": "Feras, aves, répteis e animais do mar: a lista de Gn 1:26 e 9:2. Dominamos a criação, **mas não a própria língua**. Tiago ecoa Gênesis, o seu Dia 1.",
+      "certeza": "maioria"
+    },
+    {
+      "ref": "3:9–10",
+      "tipo": "palavra",
+      "titulo": "Bendizer e amaldiçoar pela mesma boca",
+      "texto": "“Semelhança” é **homoíōsis** (G3669), a palavra que a Septuaginta usa em **Gn 1:26**. Quem amaldiçoamos ainda é feito à imagem de Deus. Por isso a fala dura pesa.",
+      "certeza": "consenso",
+      "orig": {
+        "orig": "ὁμοίωσις",
+        "translit": "homoíōsis",
+        "strong": "G3669"
+      }
+    },
+    {
+      "ref": "3:13",
+      "tipo": "palavra",
+      "titulo": "Sabedoria se prova em ações",
+      "texto": "Sábio é quem mostra “**mansidão**” (**praütēs**, G4240): força sob controle, não fraqueza. Sabedoria se vê nas ações, não só nas palavras.",
+      "certeza": "consenso",
+      "orig": {
+        "orig": "πραΰτης",
+        "translit": "praütēs",
+        "strong": "G4240 (a conferir)"
+      }
+    },
+    {
+      "ref": "3:14–16",
+      "tipo": "palavra",
+      "titulo": "Ambição egoísta: de onde vem",
+      "texto": "“Ambição egoísta” é **eritheia** (G2052), palavra da política: disputar cargo por meios injustos (BDAG). Tiago a chama “terrena, natural e demoníaca” (3:15) e diz que traz **desordem** (3:16).",
+      "certeza": "consenso",
+      "orig": {
+        "orig": "ἐριθεία",
+        "translit": "eritheía",
+        "strong": "G2052"
+      }
+    },
+    {
+      "ref": "3:17–18",
+      "tipo": "palavra",
+      "titulo": "A sabedoria de cima, em 8 retratos",
+      "texto": "“Pura, pacífica, amável, compreensiva, misericordiosa, imparcial, sincera”. **Compreensiva** é **eupeithēs**, “fácil de persuadir”: quem ouve e se deixa ensinar. A paz semeada dá **“colheita de justiça”**.",
+      "certeza": "consenso"
+    }
+  ],
+  "mulher": {
+    "nome": "Raabe",
+    "titulo": "Raabe, a mulher cujas palavras salvaram vidas",
+    "ref": "Js 2 · Tg 2:25 · Hb 11:31",
+    "cartaz": "Uma frase dela abriu uma porta ao povo de Deus.",
+    "lado_a": "Tiago a cita em 2:25 como fé que age. Em Js 2:9–11 ela **confessa** que o Deus de Israel é Deus “em cima nos céus”.",
+    "lado_b": "Ela também **mentiu aos soldados** (Js 2:4–5) para esconder os espiões. Como julgar isso é debatido: a Bíblia a elogia pela fé, não por tudo o que fez.",
+    "reflexao": "Raabe era **sem poder** numa cidade ameaçada, mas o que **disse e fez** mudou a história dela e da família, e ela está na genealogia de Jesus (Mt 1:5). Palavras e ações juntas: é o que Tiago pede em 3:13.",
+    "para_hoje": "Qual palavra minha, hoje, pode proteger ou abrir porta para alguém da minha casa ou do meu trabalho?"
+  },
+  "fontes": [
+    "Strong/BDAG (Blue Letter Bible): G2052, G3669 e G1067 conferidos em 04/12/2026; G1320, G2917, G4240 e demais, a conferir",
+    "Tradução Septuaginta de Gn 1:26 (homoíōsis): LXX, a conferir na edição de Rahlfs",
+    "Datação de Tiago (irmão de Jesus): maioria dos estudiosos; algumas propostas colocam depois de ~62 d.C.",
+    "Trechos da NVI: confira na sua Bíblia"
+  ]
+}

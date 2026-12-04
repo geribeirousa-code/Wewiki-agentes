@@ -469,7 +469,7 @@ h2.h { font-size: 14pt; font-weight: 500; margin: 11px 0 4px } h2.h small { font
 .bencao small { font-size: 6.4pt; letter-spacing: .2em; font-weight: 700; color: #fff; opacity: .92 } .bencao h3 { font-size: 26pt; line-height: 1.05 } .bencao p { font-size: 9.2pt; line-height: 1.5; margin-top: 3px }
 .notas2 { margin-top: 10px; font-size: 9pt } .ln { border-bottom: 1px solid #E1DACB; height: 22px }
 /* dia */
-.perg { margin-top: 4px; border: 1.8px dashed; border-radius: 16px; background: #FFF6D6; padding: 5px 14px 7px }
+.perg { margin-top: 2px; border: 1.8px dashed; border-radius: 16px; background: #FFF6D6; padding: 5px 14px 7px }
 .perg .scr { font-size: 15pt; color: #A06F0A; line-height: 1.1 } .perg p { font-size: 9.8pt; font-weight: 600; line-height: 1.35 }
 .est2 { border-collapse: collapse; font-size: 8.2pt; width: 100% } .est2 td { padding: 2px 4px; border-bottom: 1px dotted #D8D2C0; vertical-align: top } .est2 .rf { font: 800 7.6pt 'Nunito Sans', sans-serif; white-space: nowrap; width: .62in }
 .pws2 { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px }
@@ -494,7 +494,7 @@ h2.h { font-size: 14pt; font-weight: 500; margin: 11px 0 4px } h2.h small { font
 .pw3 .hb { width: .9in; height: .74in; font-size: 17pt }
 .pw3 .tx { flex: 1; font-size: 7.8pt; line-height: 1.3 } .pw3 .tx p { margin: 1px 0 0 } .pw3 .l1 b { font-size: 10pt; font-weight: 600 } .pw3 .l1 small { font-size: 6.2pt; color: #6B7B78 }
 .pw3 i { font: 800 5.9pt 'Nunito Sans', sans-serif; font-style: normal; letter-spacing: .1em; margin-right: 4px }
-.mulher { display: flex; gap: 12px; border-radius: 22px; padding: 6px 16px 6px 10px; margin-top: 6px; align-items: flex-start }
+.mulher { display: flex; gap: 12px; border-radius: 22px; padding: 5px 16px 5px 10px; margin-top: 4px; align-items: flex-start }
 .mulher .fig { flex: none; width: 1.15in } .mulher .fig svg { width: 100%; height: auto; display: block }
 .mulher .mt { flex: 1; font-size: 8.2pt; line-height: 1.38 } .mulher small { font-size: 6.4pt; letter-spacing: .14em; font-weight: 800; display: block }
 .mulher h3 { font-size: 15pt; font-weight: 500; line-height: 1.15 } .mulher h3 em { font: 600 7.4pt 'Nunito Sans', sans-serif; color: #6B7B78; font-style: normal; margin-left: 4px }
@@ -570,12 +570,12 @@ h1.tit-p { font-size: 40pt; color: #2F6F68; line-height: 1.1; margin: 2px 0 4px 
 .ler { padding: 0 14px; font-size: 8pt; color: #5A6B68; font-style: italic }
 .linhaA { grid-template-columns: 1fr 1.75in } .tempo .bar { margin-top: 2px }
 .mapa-l svg { width: 100%; height: auto; display: block } .mapa-l .ch { font-size: 6.8pt; color: #5A6B68; margin-top: 2px; line-height: 1.3 } .mapa-l .ch b { color: #A5435F }
-.notas3 { list-style: none; display: grid; gap: 3.5px } .notas3 li { display: flex; gap: 8px; align-items: flex-start; font-size: 7.6pt; line-height: 1.28; padding: 2px 0; border-bottom: 1px dotted #E0DACB }
+.notas3 { list-style: none; display: grid; gap: 3.5px } .notas3 li { display: flex; gap: 8px; align-items: flex-start; font-size: 7.4pt; line-height: 1.26; padding: 1.5px 0; border-bottom: 1px dotted #E0DACB }
 .notas3 .vs { flex: none; min-width: .52in; text-align: center; color: #fff; font: 800 7pt 'Nunito Sans', sans-serif; border-radius: 99px; padding: 1px 4px; margin-top: 1px }
 .tg { font: 800 5.6pt 'Nunito Sans', sans-serif; font-style: normal; letter-spacing: .08em; border-radius: 99px; padding: 0 6px; margin-right: 4px; vertical-align: 1px }
 .hb2 { font-family: 'SBL Hebrew', 'Times New Roman', 'DejaVu Serif', serif; font-size: 12pt; color: #7A5A00; margin: 0 3px 0 5px; vertical-align: -1px } .st { font: 700 6.4pt 'Nunito Sans', sans-serif; color: #7A5A00; letter-spacing: 0; display: inline }
 .mulher .ab { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin: 2px 0 3px; font-size: 7.5pt; line-height: 1.3 } .mulher .ab span { background: #fff9; border-radius: 10px; padding: 3px 8px } .mulher .ab i { font: 800 5.8pt 'Nunito Sans', sans-serif; font-style: normal; border-radius: 99px; padding: 0 6px; margin-right: 4px; display: inline-block }
-.mulher .fig { width: .95in } .mulher .fig svg { width: 100%; height: auto }
+.mulher .fig { width: .8in } .mulher .fig svg { width: 100%; height: auto }
 .fim-ok { margin-left: auto; color: #fff; font: 800 8pt 'Nunito Sans', sans-serif; border-radius: 99px; padding: 3px 14px }
 .mapa-g { display: grid; grid-template-columns: 1fr; gap: 4px } .mapa-g svg { width: 100%; height: auto; display: block }
 .chave { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; font-size: 7.7pt } .chave li { display: flex; gap: 6px; align-items: center } .chave b { flex: none; width: 17px; height: 17px; border-radius: 50%; color: #fff; text-align: center; font: 800 8pt/17px 'Nunito Sans', sans-serif } .chave u { text-decoration: none; font-weight: 700 }
@@ -777,7 +777,20 @@ def montar():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--dia", help="gera só a página do dia a partir de um DIA-*.json (v3)")
+    ap.add_argument("--paleta", default="rosa", choices=list(ACENTO))
     a = ap.parse_args()
+    if a.dia:
+        arq = Path(a.dia)
+        d = json.loads(arq.read_text(encoding="utf-8"))
+        s_ = {"numero": d.get("semana", 0), "paleta": a.paleta}
+        html = (f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Dia {d["dia"]} · {e(d["passagem"])}</title>{FONTES}<style>{CSS}</style></head><body>{dia_leitura(1, d, s_)}</body></html>')
+        out = arq.with_suffix(".html")
+        out.write_text(html, encoding="utf-8")
+        print(f"OK {out}")
+        if a.pdf and exportar_pdf(out, out.with_suffix(".pdf")):
+            print(f"OK {out.with_suffix('.pdf')}")
+        raise SystemExit(0)
     PASTA_PLANNER.mkdir(parents=True, exist_ok=True)
     for ch in cenas.CENAS:   # pinturas opcionais em Bíblia/planner/imagens/<cena>.jpg|png
         for ext in ("jpg", "jpeg", "png"):
