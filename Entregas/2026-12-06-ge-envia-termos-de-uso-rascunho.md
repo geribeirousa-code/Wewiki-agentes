@@ -66,9 +66,12 @@ Itens que chegam ao nosso endereço são conferidos e fotografados em [3 a 4 dia
 - O valor declarado é de até US$ 3.000 por envio.
 - Só entram na caixa itens já recebidos e lançados. Os demais seguem no próximo envio.
 - Ciclo de envio: [definir dias da semana]. O frete precisa estar pago até [dia/horário] para a caixa embarcar.
-- **Modalidade Packet (Correios):** não inclui seguro nem devolução da caixa aos EUA em caso de recusa da alfândega.
+- **Modalidades.** A cliente escolhe entre as que servem ao peso da caixa:
+  - **Econômica (Packet, Correios do Brasil):** até 30 kg. Prazo estimado de [10 a 12 dias úteis depois do pagamento do imposto]. **Não inclui seguro nem devolução da caixa aos EUA** se a alfândega recusar.
+  - **Correio americano (USPS Priority/Express):** até 9 kg (20 lb). Prazo estimado de [5 a 7 dias úteis]. Tem seguro opcional e devolução grátis aos EUA em caso de recusa. Não aceita líquidos.
+  - **Expressa (FedEx/courier):** [confirmar com a ABC o serviço, o limite de peso e o prazo].
 - **Seguro opcional:** [2% do valor declarado]. Peça antes do despacho.
-- Prazo estimado: [10 a 12 dias úteis depois do pagamento do imposto]. É uma estimativa, não uma promessa.
+- Os prazos são estimativas, não promessas, e podem mudar com a fiscalização da alfândega.
 
 ## 10. Itens proibidos e restritos
 
